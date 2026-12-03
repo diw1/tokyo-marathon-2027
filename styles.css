@@ -65,6 +65,19 @@ dt { color: var(--muted); }
 .footnote { color: var(--muted); margin: 12px 0 24px; font-size: .875rem; }
 .poll-note { margin-top: 12px; color: var(--muted); font-size: .94rem; }
 .band { background: #eef3ef; border-block: 1px solid var(--line); }
+.roster { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 16px; margin: 0; padding: 0; }
+.runner-link { display: flex; align-items: center; gap: 14px; padding: 16px; min-height: 84px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 5px; text-decoration: none; }
+.runner-link:hover, .runner-link:focus-visible { border-color: var(--teal); background: white; }
+.runner-initial { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #dcebe4; color: var(--teal); font-weight: 750; }
+.runner-summary { display: grid; }
+.runner-summary strong { font-size: 1.22rem; }
+.runner-summary span { font-size: .875rem; color: var(--muted); }
+.runner-action { flex: none; margin-left: auto; color: var(--teal); font-size: .875rem; text-decoration: underline; text-underline-offset: .22em; }
+.profile { min-height: 80vh; padding: 20px 0 32px; }
+.roster-return { display: inline-flex; min-height: 44px; align-items: center; font-weight: 650; }
+.profile-head { margin: 18px 0 25px; }
+.profile-head h1 { margin: 4px 0 10px; font-size: clamp(1.9rem, 4vw, 3.15rem); line-height: 1.25; }
+.profile-end { margin-top: 18px; }
 .travel-layout { display: grid; grid-template-columns: 1.65fr 1fr; gap: clamp(20px, 3vw, 40px); align-items: start; }
 .flights { display: grid; gap: 22px; }
 .flight-group { padding: 20px 24px 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; }
@@ -180,7 +193,6 @@ footer a { color: inherit; }
   .tm-area-map__place--akasaka { left: 11%; top: 59%; --pin: #ba3f2b; }
   .tm-area-map__place--marunouchi { left: 73%; top: 44%; --pin: #ba3f2b; }
   .tm-area-map__place--finish { left: 77%; top: 22%; }
-  .tm-area-map__place--hotel { left: 86%; top: 84%; --pin: #334d59; }
   .tm-area-map .tm-area-map__link { position: absolute; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; left: -9px; top: -22px; min-height: 44px; box-sizing: border-box; padding: 3px 4px 3px 25px; border: 0; border-radius: 5px; background: transparent; color: #112c37; box-shadow: none; font-family: inherit; text-align: left; text-decoration: none; white-space: nowrap; line-height: 1.35; }
   .tm-area-map__link::before { content: ""; position: absolute; left: 3px; top: 16px; width: 8px; height: 8px; box-sizing: content-box; background: var(--pin); border: 2px solid #fffcf4; border-radius: 50%; box-shadow: 0 0 0 1px var(--pin); }
   .tm-area-map__label, .tm-area-map__sub { padding: 0 4px; background: #f3f5ed; border-radius: 3px; }
@@ -188,8 +200,6 @@ footer a { color: inherit; }
   .tm-area-map__sub { font-size: 11px; font-weight: 550; color: #4c625c; }
   .tm-area-map__link:focus-visible { outline: 2px solid #006762; outline-offset: 2px; }
   .tm-area-map__link:hover .tm-area-map__label, .tm-area-map__link:focus-visible .tm-area-map__label { text-decoration: underline; text-underline-offset: 2px; }
-  .tm-area-map .tm-area-map__place--hotel .tm-area-map__link { left: auto; right: -9px; align-items: flex-end; padding: 3px 25px 3px 4px; }
-  .tm-area-map__place--hotel .tm-area-map__link::before { left: auto; right: 3px; }
   .tm-area-map .tm-area-map__caption { position: static; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 12px; padding: 10px 16px; margin: 0; background: #f4f5ef; border-top: 1px solid #cdd8d0; color: #4b625c; font-size: 12px; line-height: 1.5; }
   @media (max-width: 650px) {
     .tm-area-map__place--akasaka { left: 7%; top: 61%; }
